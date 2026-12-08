@@ -1,0 +1,36 @@
+========================================================================
+PRODUCER-CONSUMER PROCESS SYNCHRONIZATION SIMULATOR
+HOW TO RUN IN VISUAL STUDIO CODE (VS CODE)
+========================================================================
+
+1. PREREQUISITES
+   - Python 3 installed on your computer.
+   - Visual Studio Code (VS Code) with the "Python" extension installed.
+   - No extra pip libraries needed (uses built-in tkinter & threading).
+
+2. OPEN PROJECT IN VS CODE
+   Step 1: Open VS Code.
+   Step 2: Click "File" -> "Open Folder..." and select the folder
+           containing "oel.py".
+   Step 3: Click on "oel.py" in the left Explorer sidebar to open it.
+
+3. RUN THE CODE (CHOOSE ANY ONE METHOD)
+   Method A (Play Button - Easiest):
+   - Click the Run (▶) button at the top-right corner of the VS Code
+     editor window.
+
+   Method B (VS Code Integrated Terminal):
+   - Press Ctrl + ` (backtick) to open the VS Code terminal.
+   - Type the command below and press Enter:
+     python oel.py
+     (If on Linux/macOS, use: python3 oel.py)
+
+4. USING THE SIMULATOR
+   - Enter Buffer Slots, Producer/Consumer Threads, Delays, and Target Items.
+   - Select "Mutex + Sem" (Safe Mode) or "Race Demo" (Unsafe Mode).
+   - Click "Start" to run, "Pause" to hold, "Stop" to end, or "Reset" to clear.
+
+5. HOW TO CLOSE / STOP
+   - Close the simulator window using the top-right 'X' button, OR
+   - Click inside the VS Code terminal and press Ctrl + C.
+========================================================================
